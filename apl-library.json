@@ -1,20 +1,20 @@
 {
-  "name": "html_text",
-  "package": "html-text",
-  "version": "1.0.0",
-  "title": "مكتبة html_text — مكتبة html_text للغة APL للغة APL",
-  "description": "مكتبة html_text للغة APL. كلمات عربية للغة APL تلف حزمة html_text.",
-  "entry": "html_text_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "html-text"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "html_text"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-html_text"
+ "name": "html_text",
+ "package": "html-text",
+ "version": "1.0.0",
+ "title": "مكتبة html_text للغة APL",
+ "description": "مكتبة html_text للغة APL. كلمات عربية للغة APL تلف حزمة html_text.",
+ "entry": "html_text_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "html-text"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "html_text"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-html_text"
 }
